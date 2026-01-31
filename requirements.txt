@@ -1,0 +1,57 @@
+# Multi-Modal Misinformation Detection System
+# Python dependencies
+
+# Core ML
+torch>=2.0.0
+transformers>=4.35.0
+accelerate>=0.25.0
+timm>=0.9.0
+
+# Image Processing
+Pillow>=10.0.0
+opencv-python>=4.8.0
+imagehash>=4.3.0
+piexif>=1.1.3
+
+# Video Processing
+moviepy>=1.0.3
+
+# NLP
+nltk>=3.8.0
+spacy>=3.7.0
+
+# Language Support
+langdetect>=1.0.9
+deep-translator>=1.11.0
+
+# Data Science
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+
+# Visualization
+plotly>=5.18.0
+matplotlib>=3.8.0
+
+# Web Framework - UI
+streamlit>=1.28.0
+
+# Web Framework - API
+fastapi>=0.104.0
+uvicorn>=0.24.0
+python-multipart>=0.0.6
+pydantic>=2.5.0
+aiohttp>=3.9.0
+
+# LLM APIs
+google-generativeai>=0.3.0
+
+# Configuration
+python-dotenv>=1.0.0
+PyYAML>=6.0.0
+
+# Utilities
+requests>=2.31.0
+tqdm>=4.66.0
+loguru>=0.7.0
+

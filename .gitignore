@@ -1,0 +1,60 @@
+# =====================
+# Python bytecode
+# =====================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =====================
+# Virtual environments
+# =====================
+venv/
+venv_ps2/
+.env
+.env.*
+!.env.example
+
+# =====================
+# IDE / Editor files
+# =====================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =====================
+# OS generated files
+# =====================
+.DS_Store
+Thumbs.db
+
+# =====================
+# Databases / local data
+# =====================
+*.db
+analysis_history.db
+
+# =====================
+# Logs
+# =====================
+*.log
+
+# =====================
+# ML / Model artifacts
+# =====================
+models/**/*.pt
+models/**/*.pth
+models/**/*.onnx
+models/**/*.h5
+models/**/*.pkl
+
+# =====================
+# Jupyter
+# =====================
+.ipynb_checkpoints/
+
+# =====================
+# Temporary files
+# =====================
+tmp/
+temp/

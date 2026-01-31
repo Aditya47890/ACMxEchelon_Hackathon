@@ -1,0 +1,456 @@
+{
+    "description": "Database of commonly misused images for out-of-context detection",
+    "version": "1.0.0",
+    "images": [
+        {
+            "id": 1,
+            "hash": "a1b2c3d4e5f67890",
+            "source": "Reuters",
+            "date": "2016-10-15",
+            "location": "Bangkok, Thailand",
+            "description": "Flooding in Bangkok streets during 2016 monsoon season",
+            "category": "natural_disaster"
+        },
+        {
+            "id": 2,
+            "hash": "b2c3d4e5f6789012",
+            "source": "Associated Press",
+            "date": "2005-08-30",
+            "location": "New Orleans, USA",
+            "description": "Hurricane Katrina flooding in New Orleans",
+            "category": "natural_disaster"
+        },
+        {
+            "id": 3,
+            "hash": "c3d4e5f678901234",
+            "source": "AFP",
+            "date": "2019-09-20",
+            "location": "Amazon Rainforest, Brazil",
+            "description": "Amazon fires during 2019 fire season",
+            "category": "natural_disaster"
+        },
+        {
+            "id": 4,
+            "hash": "d4e5f67890123456",
+            "source": "Getty Images",
+            "date": "2011-03-11",
+            "location": "Fukushima, Japan",
+            "description": "Tsunami waves hitting Japanese coast after earthquake",
+            "category": "natural_disaster"
+        },
+        {
+            "id": 5,
+            "hash": "e5f6789012345678",
+            "source": "EPA",
+            "date": "2020-01-15",
+            "location": "Australia",
+            "description": "Australian bushfire wildlife rescue",
+            "category": "natural_disaster"
+        },
+        {
+            "id": 6,
+            "hash": "f67890123456789a",
+            "source": "Al Jazeera",
+            "date": "2012-11-20",
+            "location": "Gaza, Palestine",
+            "description": "Destruction in Gaza during conflict",
+            "category": "conflict"
+        },
+        {
+            "id": 7,
+            "hash": "7890123456789abc",
+            "source": "BBC",
+            "date": "2014-03-01",
+            "location": "Crimea, Ukraine",
+            "description": "Protests in Crimea during annexation",
+            "category": "political"
+        },
+        {
+            "id": 8,
+            "hash": "890123456789abcd",
+            "source": "CNN",
+            "date": "2018-06-15",
+            "location": "US-Mexico Border",
+            "description": "Migrant detention facilities",
+            "category": "political"
+        },
+        {
+            "id": 9,
+            "hash": "90123456789abcde",
+            "source": "New York Times",
+            "date": "2020-05-30",
+            "location": "Minneapolis, USA",
+            "description": "George Floyd protests in US cities",
+            "category": "political"
+        },
+        {
+            "id": 10,
+            "hash": "0123456789abcdef",
+            "source": "Washington Post",
+            "date": "2021-01-06",
+            "location": "Washington DC, USA",
+            "description": "Capitol building during January 6 events",
+            "category": "political"
+        },
+        {
+            "id": 11,
+            "hash": "123456789abcdef0",
+            "source": "UNICEF",
+            "date": "2015-09-02",
+            "location": "Mediterranean Sea",
+            "description": "Syrian refugee crisis Mediterranean crossing",
+            "category": "humanitarian"
+        },
+        {
+            "id": 12,
+            "hash": "23456789abcdef01",
+            "source": "WHO",
+            "date": "2020-03-15",
+            "location": "Wuhan, China",
+            "description": "COVID-19 hospital scenes early pandemic",
+            "category": "health"
+        },
+        {
+            "id": 13,
+            "hash": "3456789abcdef012",
+            "source": "National Geographic",
+            "date": "2018-08-01",
+            "location": "Arctic Ocean",
+            "description": "Polar bear on melting ice climate change",
+            "category": "environment"
+        },
+        {
+            "id": 14,
+            "hash": "456789abcdef0123",
+            "source": "Reuters",
+            "date": "2013-04-15",
+            "location": "Boston, USA",
+            "description": "Boston Marathon bombing aftermath",
+            "category": "terrorism"
+        },
+        {
+            "id": 15,
+            "hash": "56789abcdef01234",
+            "source": "Sky News",
+            "date": "2017-06-14",
+            "location": "London, UK",
+            "description": "Grenfell Tower fire in London",
+            "category": "disaster"
+        },
+        {
+            "id": 16,
+            "hash": "6789abcdef012345",
+            "source": "AP",
+            "date": "2019-04-15",
+            "location": "Paris, France",
+            "description": "Notre Dame Cathedral fire",
+            "category": "disaster"
+        },
+        {
+            "id": 17,
+            "hash": "789abcdef0123456",
+            "source": "AFP",
+            "date": "2020-08-04",
+            "location": "Beirut, Lebanon",
+            "description": "Beirut port explosion aftermath",
+            "category": "disaster"
+        },
+        {
+            "id": 18,
+            "hash": "89abcdef01234567",
+            "source": "Reuters",
+            "date": "2022-02-24",
+            "location": "Kyiv, Ukraine",
+            "description": "Russian invasion of Ukraine early days",
+            "category": "conflict"
+        },
+        {
+            "id": 19,
+            "hash": "9abcdef012345678",
+            "source": "BBC",
+            "date": "2017-08-25",
+            "location": "Myanmar",
+            "description": "Rohingya refugee crisis",
+            "category": "humanitarian"
+        },
+        {
+            "id": 20,
+            "hash": "abcdef0123456789",
+            "source": "CCTV",
+            "date": "2019-10-01",
+            "location": "Hong Kong",
+            "description": "Hong Kong democracy protests",
+            "category": "political"
+        },
+        {
+            "id": 21,
+            "hash": "bcdef0123456789a",
+            "source": "Al Arabiya",
+            "date": "2011-01-25",
+            "location": "Cairo, Egypt",
+            "description": "Egyptian revolution Tahrir Square",
+            "category": "political"
+        },
+        {
+            "id": 22,
+            "hash": "cdef0123456789ab",
+            "source": "EPA",
+            "date": "2023-02-06",
+            "location": "Turkey-Syria Border",
+            "description": "Turkey-Syria earthquake devastation",
+            "category": "natural_disaster"
+        },
+        {
+            "id": 23,
+            "hash": "def0123456789abc",
+            "source": "NASA",
+            "date": "2019-08-20",
+            "location": "Space",
+            "description": "Satellite view of hurricane approaching coast",
+            "category": "natural_disaster"
+        },
+        {
+            "id": 24,
+            "hash": "ef0123456789abcd",
+            "source": "Getty",
+            "date": "2010-01-12",
+            "location": "Port-au-Prince, Haiti",
+            "description": "Haiti earthquake destruction",
+            "category": "natural_disaster"
+        },
+        {
+            "id": 25,
+            "hash": "f0123456789abcde",
+            "source": "Reuters",
+            "date": "2016-07-14",
+            "location": "Nice, France",
+            "description": "Bastille Day attack aftermath",
+            "category": "terrorism"
+        },
+        {
+            "id": 26,
+            "hash": "0123456789abcdef",
+            "source": "AP",
+            "date": "2015-11-13",
+            "location": "Paris, France",
+            "description": "Paris attacks November 2015",
+            "category": "terrorism"
+        },
+        {
+            "id": 27,
+            "hash": "1234567890abcdef",
+            "source": "BBC",
+            "date": "2001-09-11",
+            "location": "New York, USA",
+            "description": "9/11 World Trade Center attacks",
+            "category": "terrorism"
+        },
+        {
+            "id": 28,
+            "hash": "234567890abcdef1",
+            "source": "Guardian",
+            "date": "2019-03-15",
+            "location": "Christchurch, New Zealand",
+            "description": "Christchurch mosque attacks memorial",
+            "category": "terrorism"
+        },
+        {
+            "id": 29,
+            "hash": "34567890abcdef12",
+            "source": "NOAA",
+            "date": "2017-09-10",
+            "location": "Florida, USA",
+            "description": "Hurricane Irma approaching Florida",
+            "category": "natural_disaster"
+        },
+        {
+            "id": 30,
+            "hash": "4567890abcdef123",
+            "source": "Reuters",
+            "date": "2021-07-14",
+            "location": "Germany",
+            "description": "European floods 2021",
+            "category": "natural_disaster"
+        },
+        {
+            "id": 31,
+            "hash": "567890abcdef1234",
+            "source": "AFP",
+            "date": "2018-11-08",
+            "location": "California, USA",
+            "description": "Paradise California Camp Fire",
+            "category": "natural_disaster"
+        },
+        {
+            "id": 32,
+            "hash": "67890abcdef12345",
+            "source": "AP",
+            "date": "2011-07-22",
+            "location": "Utoya, Norway",
+            "description": "Norway attacks memorial",
+            "category": "terrorism"
+        },
+        {
+            "id": 33,
+            "hash": "7890abcdef123456",
+            "source": "Reuters",
+            "date": "2023-10-07",
+            "location": "Israel",
+            "description": "Israel-Hamas conflict October 2023",
+            "category": "conflict"
+        },
+        {
+            "id": 34,
+            "hash": "890abcdef1234567",
+            "source": "Red Cross",
+            "date": "2014-08-08",
+            "location": "Syria",
+            "description": "Syrian civil war humanitarian crisis",
+            "category": "conflict"
+        },
+        {
+            "id": 35,
+            "hash": "90abcdef12345678",
+            "source": "UNHCR",
+            "date": "2016-06-20",
+            "location": "Jordan",
+            "description": "Zaatari refugee camp aerial view",
+            "category": "humanitarian"
+        },
+        {
+            "id": 36,
+            "hash": "0abcdef123456789",
+            "source": "CBS",
+            "date": "2017-10-01",
+            "location": "Las Vegas, USA",
+            "description": "Las Vegas shooting Route 91 Harvest festival",
+            "category": "terrorism"
+        },
+        {
+            "id": 37,
+            "hash": "abcdef1234567890",
+            "source": "VOA",
+            "date": "2021-08-15",
+            "location": "Kabul, Afghanistan",
+            "description": "Taliban takeover Afghanistan Kabul airport",
+            "category": "conflict"
+        },
+        {
+            "id": 38,
+            "hash": "bcdef12345678901",
+            "source": "CNBC",
+            "date": "2008-09-15",
+            "location": "New York, USA",
+            "description": "Wall Street Lehman Brothers bankruptcy",
+            "category": "financial"
+        },
+        {
+            "id": 39,
+            "hash": "cdef123456789012",
+            "source": "NASA",
+            "date": "2003-02-01",
+            "location": "Texas, USA",
+            "description": "Space Shuttle Columbia disaster",
+            "category": "disaster"
+        },
+        {
+            "id": 40,
+            "hash": "def1234567890123",
+            "source": "BP",
+            "date": "2010-04-20",
+            "location": "Gulf of Mexico",
+            "description": "Deepwater Horizon oil spill",
+            "category": "environment"
+        },
+        {
+            "id": 41,
+            "hash": "ef12345678901234",
+            "source": "TEPCO",
+            "date": "2011-03-12",
+            "location": "Fukushima, Japan",
+            "description": "Fukushima nuclear plant explosion",
+            "category": "disaster"
+        },
+        {
+            "id": 42,
+            "hash": "f123456789012345",
+            "source": "AFP",
+            "date": "2016-08-24",
+            "location": "Amatrice, Italy",
+            "description": "Italy earthquake 2016",
+            "category": "natural_disaster"
+        },
+        {
+            "id": 43,
+            "hash": "1234567890123456",
+            "source": "Xinhua",
+            "date": "2015-08-12",
+            "location": "Tianjin, China",
+            "description": "Tianjin chemical explosion",
+            "category": "disaster"
+        },
+        {
+            "id": 44,
+            "hash": "2345678901234567",
+            "source": "EPA",
+            "date": "2022-08-15",
+            "location": "Europe",
+            "description": "European heat wave drought rivers",
+            "category": "environment"
+        },
+        {
+            "id": 45,
+            "hash": "3456789012345678",
+            "source": "Getty",
+            "date": "2020-06-01",
+            "location": "Washington DC, USA",
+            "description": "Lafayette Square protests and clearing",
+            "category": "political"
+        },
+        {
+            "id": 46,
+            "hash": "4567890123456789",
+            "source": "TIME",
+            "date": "2013-08-21",
+            "location": "Damascus, Syria",
+            "description": "Syria chemical weapons attack aftermath",
+            "category": "conflict"
+        },
+        {
+            "id": 47,
+            "hash": "567890123456789a",
+            "source": "Reuters",
+            "date": "2014-07-17",
+            "location": "Eastern Ukraine",
+            "description": "MH17 crash site wreckage",
+            "category": "disaster"
+        },
+        {
+            "id": 48,
+            "hash": "67890123456789ab",
+            "source": "NYT",
+            "date": "2019-05-06",
+            "location": "Washington DC, USA",
+            "description": "Mueller report press conference",
+            "category": "political"
+        },
+        {
+            "id": 49,
+            "hash": "7890123456789abc",
+            "source": "AP",
+            "date": "2020-11-07",
+            "location": "Philadelphia, USA",
+            "description": "Election results celebrations 2020",
+            "category": "political"
+        },
+        {
+            "id": 50,
+            "hash": "890123456789abcd",
+            "source": "ESA",
+            "date": "2023-07-01",
+            "location": "Global",
+            "description": "Record global temperature visualization",
+            "category": "environment"
+        }
+    ]
+}
